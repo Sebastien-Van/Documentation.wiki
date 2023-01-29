@@ -1,0 +1,1 @@
+This sidebar will be used to explore different topics
